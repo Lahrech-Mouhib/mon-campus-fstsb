@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mon Campus brand palette -->
+    <color name="colorPrimary">#0B5541</color>
+    <color name="colorPrimaryDark">#083F30</color>
+    <color name="colorAccent">#F2A93B</color>
+    <color name="brandGreen">#0B5541</color>
+    <color name="brandGreenLight">#2AA37D</color>
+    <color name="brandAmber">#F2A93B</color>
+</resources>

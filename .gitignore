@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/captures/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temp / generated pitch artifacts
+mon-campus/pitch-frames/
+mon-campus/pitch-v2-frames/
+mon-campus/pitch-v3-frames/
+mon-campus/pitch-v2-clips/
+mon-campus/pitch-v3-clips/
+mon-campus/pitch-v4-clips/
+mon-campus/.edge-pitch-profile*/
+mon-campus/pitch-*.mp3
+mon-campus/pitch-*.vtt
+mon-campus/pitch-*.txt
+mon-campus/pitch-concat.txt
+mon-campus/pitch-v2-concat.txt
+mon-campus/pitch-v3-concat.txt
+mon-campus/pitch-v4-concat.txt
+mon-campus/capture-*.mjs
+mon-campus/debug-capture.mjs
+mon-campus/make-pitch-*.ps1
+mon-campus/serve-dist.mjs
+mon-campus/serve-dist.log
+mon-campus/serve.log
+mon-campus/preview.log
+mon-campus/build-apk*.log
+mon-campus/android/build-apk*.log
+mon-campus/android/apk-verify.txt
+mon-campus/android/.gradle-local/
+
+# Large local binaries (optional)
+*.exe

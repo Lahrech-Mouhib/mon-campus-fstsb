@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0B5541" />
+    <title>Mon Campus — Logo</title>
+    <style>
+      * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+      html, body { margin: 0; min-height: 100%; }
+      body {
+        font-family: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        background:
+          radial-gradient(ellipse 70% 55% at 50% -5%, rgba(42,163,125,0.35), transparent 60%),
+          linear-gradient(165deg, #0d3b2f 0%, #0a2a22 55%, #071d18 100%);
+        color: #eaf3f0;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: calc(28px + env(safe-area-inset-top)) 20px calc(32px + env(safe-area-inset-bottom));
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .kicker {
+        font-size: 11px; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase;
+        color: #6fd3ae; margin: 0 0 8px;
+      }
+      h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.02em; text-align: center; }
+      .sub { margin: 0 0 26px; color: #9db8b0; font-size: 14px; text-align: center; max-width: 340px; line-height: 1.5; }
+
+      .logo-card {
+        width: 100%; max-width: 340px;
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 28px;
+        padding: 26px;
+        display: flex; flex-direction: column; align-items: center;
+        box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+      }
+      .logo-card img { width: 180px; height: 180px; border-radius: 44px; display: block; }
+      .wordmark { width: 100%; max-width: 300px; margin-top: 22px; opacity: 0.95; }
+
+      .actions { width: 100%; max-width: 340px; display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+      a.btn {
+        display: flex; align-items: center; justify-content: center; gap: 10px;
+        width: 100%; padding: 15px 18px; border-radius: 16px;
+        font-size: 15px; font-weight: 700; text-decoration: none;
+        color: #06231b; background: linear-gradient(135deg, #34c294, #1f9a73);
+        box-shadow: 0 10px 24px rgba(31,154,115,0.35);
+        transition: transform .12s ease;
+      }
+      a.btn:active { transform: scale(0.98); }
+      a.btn.secondary {
+        background: rgba(255,255,255,0.07);
+        color: #d9ebe5;
+        border: 1px solid rgba(255,255,255,0.16);
+        box-shadow: none;
+        font-weight: 600;
+      }
+      a.btn svg { width: 19px; height: 19px; flex: 0 0 auto; }
+      .size { font-weight: 500; opacity: 0.7; font-size: 12px; }
+
+      .hint {
+        margin-top: 26px; max-width: 340px; font-size: 12.5px; line-height: 1.65;
+        color: #93ada5; text-align: center;
+        border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;
+      }
+      .hint strong { color: #cfe6df; }
+      .url {
+        display: block; margin-top: 8px; font-size: 11px; word-break: break-all;
+        color: #6fd3ae; font-family: ui-monospace, 'Cascadia Code', monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="kicker">Mon Campus · FST Sidi Bouzid</p>
+    <h1>Logo de l'application</h1>
+    <p class="sub">Téléchargez le logo sur votre téléphone, ou appuyez longuement sur l'image pour l'enregistrer.</p>
+
+    <div class="logo-card">
+      <img src="/logo.png" alt="Logo Mon Campus" />
+      <img class="wordmark" src="/logo-wordmark-dark.png" alt="Mon Campus — FST Sidi Bouzid" />
+    </div>
+
+    <div class="actions">
+      <a class="btn" href="/logo.png" download="MonCampus-logo.png">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+        Télécharger le logo PNG <span class="size">1024×1024</span>
+      </a>
+      <a class="btn secondary" href="/logo-512.png" download="MonCampus-logo-512.png">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+        PNG léger <span class="size">512×512</span>
+      </a>
+      <a class="btn secondary" href="/logo.svg" download="MonCampus-logo.svg">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+        Logo vectoriel <span class="size">SVG</span>
+      </a>
+      <a class="btn secondary" href="/logo-wordmark.png" download="MonCampus-logo-wordmark.png">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+        Logo + texte <span class="size">PNG</span>
+      </a>
+    </div>
+
+    <p class="hint">
+      <strong>Sur iPhone :</strong> appui long sur une image → « Enregistrer dans Photos ».<br />
+      <strong>Sur Android :</strong> appuyez sur un bouton pour télécharger le fichier.
+      <span class="url" id="page-url"></span>
+    </p>
+
+    <script>
+      document.getElementById('page-url').textContent = location.href;
+    </script>
+  </body>
+</html>

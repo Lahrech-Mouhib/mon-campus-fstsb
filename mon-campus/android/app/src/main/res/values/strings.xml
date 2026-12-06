@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mon Campus</string>
+    <string name="title_activity_main">Mon Campus</string>
+    <string name="package_name">tn.fstsb.moncampus</string>
+    <string name="custom_url_scheme">tn.fstsb.moncampus</string>
+</resources>

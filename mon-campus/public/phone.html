@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mon Campus — Aperçu mobile</title>
+    <style>
+      * { box-sizing: border-box; }
+      html, body { height: 100%; margin: 0; }
+      body {
+        font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+        background:
+          radial-gradient(ellipse 60% 50% at 50% 0%, rgba(42,163,125,0.18), transparent 65%),
+          linear-gradient(160deg, #0d1a17 0%, #0a1210 60%, #07100d 100%);
+        color: #e8f1ee;
+        height: 100vh;
+        height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+
+      .preview-bar {
+        flex: 0 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 10px 16px;
+        font-size: 12px;
+        color: #9db5ae;
+        letter-spacing: 0.02em;
+      }
+      .preview-bar strong { color: #e8f1ee; font-weight: 700; letter-spacing: -0.01em; }
+      .preview-bar .dot {
+        width: 6px; height: 6px; border-radius: 999px; background: #34c294;
+        box-shadow: 0 0 10px #34c294;
+      }
+      .preview-bar .size {
+        font-size: 10px; font-weight: 700; letter-spacing: 0.04em;
+        color: #6fd3ae; background: rgba(52,194,148,0.1);
+        border: 1px solid rgba(52,194,148,0.22);
+        padding: 3px 8px; border-radius: 999px;
+      }
+
+      .stage {
+        position: relative;
+        flex: 1 1 auto;
+        min-height: 0;
+      }
+
+      /* Fixed 390 x 844 screen; the whole device is scaled to fit the pane. */
+      .phone {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 414px;
+        height: 868px;
+        padding: 12px;
+        background: #0b0f0e;
+        border-radius: 56px;
+        transform: translate(-50%, -50%);
+        transform-origin: center center;
+        box-shadow:
+          0 0 0 2px #2a3531,
+          0 0 0 7px #0b0f0e,
+          0 45px 100px rgba(0,0,0,0.65),
+          inset 0 0 0 1px rgba(255,255,255,0.06);
+      }
+      .phone iframe {
+        width: 390px;
+        height: 844px;
+        border: 0;
+        border-radius: 45px;
+        background: #f6f8f7;
+        display: block;
+        overflow: hidden;
+      }
+
+      .live {
+        position: absolute;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        font-size: 11px;
+        color: #6f8a82;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="preview-bar">
+      <span class="dot"></span>
+      <span><strong>Mon Campus</strong> · Aperçu mobile</span>
+      <span class="size">390 × 844</span>
+    </div>
+
+    <div class="stage">
+      <div class="phone">
+        <iframe id="app" src="/" title="Mon Campus — aperçu téléphone"></iframe>
+      </div>
+    </div>
+
+    <div class="live"><span class="dot" style="width:5px;height:5px;border-radius:999px;background:#34c294;display:inline-block"></span> Live preview · FST Sidi Bouzid</div>
+
+    <script>
+      (function () {
+        var phone = document.querySelector('.phone');
+        var stage = document.querySelector('.stage');
+        if (!phone || !stage) return;
+
+        function fit() {
+          var availW = Math.max(120, stage.clientWidth - 20);
+          var availH = Math.max(120, stage.clientHeight - 28);
+          var scale = Math.min(availW / 414, availH / 868, 1);
+          phone.style.transform = 'translate(-50%, -50%) scale(' + scale + ')';
+        }
+
+        fit();
+        if (window.ResizeObserver) {
+          new ResizeObserver(fit).observe(stage);
+        }
+        window.addEventListener('resize', fit);
+        window.addEventListener('orientationchange', fit);
+        window.requestAnimationFrame(fit);
+
+        // Preview-only: hide the desktop scrollbar inside the phone screen.
+        var frame = document.getElementById('app');
+        function cleanScreen() {
+          try {
+            var doc = frame.contentDocument;
+            if (!doc || !doc.head) return;
+            if (doc.getElementById('embed-scrollbar-style')) return;
+            var style = doc.createElement('style');
+            style.id = 'embed-scrollbar-style';
+            style.textContent = '::-webkit-scrollbar{width:0!important;height:0!important}html{scrollbar-width:none}';
+            doc.head.appendChild(style);
+          } catch (e) {}
+        }
+        frame.addEventListener('load', cleanScreen);
+        cleanScreen();
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "appId": "tn.fstsb.moncampus",
+  "appName": "Mon Campus",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

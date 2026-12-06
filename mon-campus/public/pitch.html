@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B5541" />
+  <title>Mon Campus — Pitch</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: #0b1412; color: #eaf3f0; font-family: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    body { display: grid; grid-template-columns: minmax(340px, 520px) 1fr; min-height: 100vh; }
+    .script {
+      padding: 28px 28px 40px; overflow: auto; border-right: 1px solid rgba(255,255,255,0.08);
+      background: linear-gradient(180deg, #102a24 0%, #0b1412 100%);
+    }
+    .kicker { font-size: 11px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: #6fd3ae; margin: 0 0 8px; }
+    h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -.02em; }
+    .meta { color: #9db8b0; font-size: 13px; margin: 0 0 22px; line-height: 1.6; }
+    .meta b { color: #d9ebe5; }
+    .block { margin: 0 0 18px; padding: 16px 16px 14px; border-radius: 16px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); }
+    .time { display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: .08em; color: #06231b; background: #6fd3ae; padding: 4px 8px; border-radius: 999px; margin-bottom: 8px; }
+    .scene { font-size: 11px; font-weight: 700; color: #f2c36a; margin: 0 0 8px; text-transform: uppercase; letter-spacing: .06em; }
+    .block p { margin: 0; font-size: 15px; line-height: 1.75; color: #e6f1ee; }
+    .block p + p { margin-top: 10px; }
+    .hint { margin-top: 18px; font-size: 12px; color: #8ea8a0; line-height: 1.7; }
+    .hint code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 6px; color: #cfe6df; }
+    .demo { position: relative; min-height: 100vh; display: flex; flex-direction: column; background:
+      radial-gradient(ellipse 60% 45% at 50% 0%, rgba(42,163,125,0.18), transparent 65%),
+      linear-gradient(160deg, #0d1a17 0%, #0a1210 100%); }
+    .demo-bar { padding: 14px 20px; font-size: 12px; color: #9db8b0; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .dot { width: 7px; height: 7px; border-radius: 999px; background: #34c294; box-shadow: 0 0 10px #34c294; }
+    .demo-bar b { color: #eaf3f0; }
+    .frame-wrap { flex: 1; display: flex; align-items: center; justify-content: center; padding: 24px; min-height: 0; }
+    .phone {
+      width: min(390px, 100%); height: min(800px, calc(100vh - 100px));
+      background: #0b0f0e; border-radius: 44px; padding: 10px;
+      box-shadow: 0 0 0 2px #2a3531, 0 0 0 6px #0b0f0e, 0 40px 90px rgba(0,0,0,.6);
+    }
+    .phone iframe { width: 100%; height: 100%; border: 0; border-radius: 34px; background: #f6f8f7; }
+    @media (max-width: 980px) {
+      body { grid-template-columns: 1fr; }
+      .script { border-right: 0; border-bottom: 1px solid rgba(255,255,255,0.08); max-height: 46vh; }
+      .demo { min-height: 54vh; }
+      .phone { height: min(680px, 52vh); }
+    }
+    @media print { .demo { display: none; } body { display: block; } .script { border: 0; } }
+  </style>
+</head>
+<body>
+  <div class="script">
+    <p class="kicker">Mon Campus · FST Sidi Bouzid</p>
+    <h1>Pitch de l'application</h1>
+    <p class="meta"><b>Durée cible :</b> 2 min 15 – 2 min 30 · <b>Langue :</b> français · <b>Ton :</b> clair, confiant, orienté solution.</p>
+
+    <div class="block">
+      <div class="time">0:00 – 0:20</div>
+      <p class="scene">À l'écran : page de connexion / accueil</p>
+      <p>« Chaque jour, à la FST Sidi Bouzid, les étudiants perdent du temps pour une chose simple : trouver la bonne information. Quel est le prochain cours ? Est-ce que la salle est libre ? Où se passe l'examen ? Y a-t-il une annonce importante ? »</p>
+      <p>« Aujourd’hui, ces informations sont dispersées, parfois partagées trop tard, et difficiles à suivre. C’est exactement pour ça que nous avons créé <b>Mon Campus</b>. »</p>
+    </div>
+
+    <div class="block">
+      <div class="time">0:20 – 0:45</div>
+      <p class="scene">À l'écran : connexion étudiant, puis tableau de bord</p>
+      <p>« Mon Campus est une application mobile pensée pour la FST Sidi Bouzid, qui réunit tout le campus dans une seule interface simple et moderne. En quelques secondes, l’étudiant se connecte et accède à son espace personnel : son prochain cours, ses examens, ses annonces, ses salles libres et ses raccourcis utiles. »</p>
+      <p>« L’objectif est clair : faire gagner du temps aux étudiants, et simplifier la communication au sein de la faculté. »</p>
+    </div>
+
+    <div class="block">
+      <div class="time">0:45 – 1:20</div>
+      <p class="scene">À l'écran : emploi du temps → examens → salles libres → annonces</p>
+      <p>« Avec l’emploi du temps intelligent, l’étudiant voit immédiatement son cours actuel, son prochain cours, et le planning de la semaine. Plus besoin de chercher sur des captures d’écran ou des messages perdus. »</p>
+      <p>« Avec le module examens, toutes les dates, heures et salles sont regroupées au même endroit. Avec “Salles libres”, l’étudiant sait en temps réel où il peut travailler ou réviser. Et grâce aux annonces, l’information importante arrive directement dans l’application, au bon groupe, au bon moment. »</p>
+    </div>
+
+    <div class="block">
+      <div class="time">1:20 – 1:50</div>
+      <p class="scene">À l'écran : cours/exercices → chat → assistant IA → carte étudiant</p>
+      <p>« Mais Mon Campus va plus loin qu’un simple planning. Les professeurs peuvent partager des cours et des exercices. Les étudiants peuvent échanger dans un chat de groupe, demander de l’aide et collaborer. »</p>
+      <p>« L’application intègre aussi un assistant intelligent qui répond aux questions du campus : “Quel est mon prochain cours ?”, “Où est mon examen ?”, “Y a-t-il une salle libre ?”. Et pour compléter l’expérience, chaque étudiant peut créer sa carte étudiant numérique directement depuis l’application. »</p>
+    </div>
+
+    <div class="block">
+      <div class="time">1:50 – 2:15</div>
+      <p class="scene">À l'écran : espace prof / admin / club (aperçu rapide)</p>
+      <p>« Mon Campus n’est pas seulement utile pour les étudiants. Les professeurs ont leur espace pour publier des supports. Les clubs peuvent communiquer avec leurs membres. Et l’administration peut gérer les emplois du temps, les examens, les annonces et les ressources, depuis un seul tableau de bord. »</p>
+      <p>« Résultat : une seule application, plusieurs espaces, et une meilleure organisation pour toute la FST Sidi Bouzid. »</p>
+    </div>
+
+    <div class="block">
+      <div class="time">2:15 – 2:30</div>
+      <p class="scene">À l'écran : retour accueil, puis logo / écran de fin</p>
+      <p>« Mon Campus, c’est une solution simple, utile et moderne pour connecter les étudiants, les enseignants et l’administration. Notre ambition est de transformer la vie universitaire au quotidien : moins de confusion, plus de communication, et un campus vraiment connecté. »</p>
+      <p>« <b>Mon Campus — votre campus, plus connecté.</b> »</p>
+    </div>
+
+    <p class="hint"><b>Astuce enregistrement :</b> ouvre cette page sur ton PC, mets l’app sur les écrans indiqués à droite, puis enregistre l’écran pendant que tu lis le script. Le lien de l’app : <code>/phone.html</code> ou <code>/</code>.</p>
+  </div>
+
+  <div class="demo">
+    <div class="demo-bar"><span class="dot"></span> <b>Démo live</b> — Mon Campus (utilise l’app ici pendant le pitch)</div>
+    <div class="frame-wrap">
+      <div class="phone">
+        <iframe src="/" title="Démo Mon Campus"></iframe>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
